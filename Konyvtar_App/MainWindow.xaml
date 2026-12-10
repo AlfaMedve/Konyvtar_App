@@ -18,33 +18,119 @@
 
         <StackPanel Orientation="Horizontal"
                     Margin="10"
-                    Grid.ColumnSpan="2">
+                    Grid.ColumnSpan="2"
+                    Grid.Row="0"
+                    Grid.Column="0">
             <TextBlock Text="Keresés cím alapján:"
-                       FontSize="16"/>
+                       FontSize="15"
+                       Margin="0 5 10 0"/>
             <TextBox x:Name="tbx_cimKeres"
-                     FontSize="16"
-                     Margin="0 0 0 0" Width="193"/>
+                     FontSize="15"
+                     Margin="0 0 0 0" Width="178" Height="21"/>
             <TextBlock Text="Műfaj:"
-                       FontSize="16"/>
-            <TextBox x:Name="tbx_mufaj"
-                     FontSize="16"
-                     Margin="0 0 0 0" Width="193"/>
+                       FontSize="15"
+                       Margin="10 5 10 0"/>
+            <ComboBox x:Name="cbx_mufajKeres"
+                     FontSize="15"
+                     Margin="0 0 0 0" Width="178" Height="21"/>
         </StackPanel>
 
-        <StackPanel Orientation="Vertical"
-                        Margin="10"
-                    Grid.Row="1">
-            <TextBlock Text="Cím:"
-                       FontSize="16"/>
-            <TextBox x:Name="tbx_cim"
-                     FontSize="16"
-                     Margin="0 0 0 0" 
-                     Width="193"
-                     Grid.Row="1"/>
 
+        <GroupBox Header="Könyv kezelése"
+                    Grid.Row="1"
+                  Grid.Column="0"
+                  Margin="5">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal"
+                            Margin="5">
+                    <TextBlock Text="Cím:"
+                    FontSize="15"/>
+                    <TextBox x:Name="tbx_cim"
+                    FontSize="16"
+                    Margin="56 0 0 0" 
+                    Width="178" 
+                    Height="21"/>
+                </StackPanel>
 
-        </StackPanel>
+                <StackPanel Orientation="Horizontal"
+                            Margin="5">
+                    <TextBlock Text="Szerző:"
+                    FontSize="15"/>
+                    <TextBox x:Name="tbx_szerzo"
+                    FontSize="15"
+                    Margin="38 0 0 0" 
+                    Width="178" 
+                    Height="21"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="5">
+                    <TextBlock Text="Kiadás éve:"
+                    FontSize="15"/>
+                    <TextBox x:Name="tbx_kiadaseve"
+                    FontSize="15"
+                    Margin="10 0 0 0" 
+                    Width="178" 
+                    Height="21"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="5">
+                    <TextBlock Text="Műfaj:"
+                    FontSize="15"/>
+                    <ComboBox x:Name="cbx_mufaj"
+                    FontSize="15"
+                    Margin="44 0 0 0" 
+                    Width="178" 
+                    Height="21"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="5">
+                    <TextBlock Text="Kölcsönözhető:"
+                    FontSize="15"/>
+                    <CheckBox x:Name="ckx_kolcsonzo"
+                    FontSize="16"
+                    Margin="5 5 0 0" 
+                    Width="178" 
+                    Height="21"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button x:Name="btn_hozzaad" 
+                        Content="Hozzáadás" 
+                        Width="90" 
+                        FontSize="15"
+                        Margin="5"/>
+                    <Button x:Name="btn_modositas" 
+                        Content="Módosítás" 
+                        Width="90" 
+                        FontSize="15"
+                        Margin="5"/>
+                    <Button x:Name="btn_torles" 
+                        Content="Törlés" 
+                        Width="90" 
+                        FontSize="15"
+                        Margin="5"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button x:Name="btn_urlap" 
+                        Content="Űrlap törlése és az adatok betöltése" 
+                        Width="290" 
+                        FontSize="15"
+                        Margin="5"/>
+                </StackPanel>
+                
+            </StackPanel>
+        </GroupBox>
+
         <DataGrid Grid.Column="1"
-                      Grid.Row="1"/>
+                  Grid.Row="1"
+                  Margin="10"
+                  IsReadOnly="True" 
+                  CanUserDeleteRows="False" 
+                  CanUserAddRows="False" 
+                  SelectionMode="Single"/>
     </Grid>
 </Window>

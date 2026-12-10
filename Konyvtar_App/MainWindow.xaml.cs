@@ -13,6 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using NetworkHelper;
 using MySqlConnector;
+using System.Data;
 
 namespace Konyvtar_App
 {
@@ -21,6 +22,8 @@ namespace Konyvtar_App
     /// </summary>
     public partial class MainWindow : Window
     {
+        string connString = "server=localhost;user=root;password=;database=konyvtar_db";
+        List<string> mufaj = new List<string>();
         public MainWindow()
         {
             InitializeComponent();
