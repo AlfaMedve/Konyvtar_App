@@ -21,7 +21,7 @@
                     Grid.ColumnSpan="2">
             <TextBlock Text="Keresés cím alapján:"
                        FontSize="16"/>
-            <TextBox x:Name="tbx_cim"
+            <TextBox x:Name="tbx_cimKeres"
                      FontSize="16"
                      Margin="0 0 0 0" Width="193"/>
             <TextBlock Text="Műfaj:"
@@ -36,7 +36,11 @@
                     Grid.Row="1">
             <TextBlock Text="Cím:"
                        FontSize="16"/>
-
+            <TextBox x:Name="tbx_cim"
+                     FontSize="16"
+                     Margin="0 0 0 0" 
+                     Width="193"
+                     Grid.Row="1"/>
 
 
         </StackPanel>

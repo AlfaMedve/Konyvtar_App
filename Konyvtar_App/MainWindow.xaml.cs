@@ -25,5 +25,9 @@ namespace Konyvtar_App
         {
             InitializeComponent();
         }
+        private bool szamE()
+        {
+            return szamE();
+        }
     }
 }
