@@ -26,13 +26,13 @@
                        Margin="0 5 10 0"/>
             <TextBox x:Name="tbx_cimKeres"
                      FontSize="15"
-                     Margin="0 0 0 0" Width="178" Height="21"/>
+                     Margin="0 0 0 0" Width="178" Height="21" TextChanged="tbx_cimKeres_TextChanged"/>
             <TextBlock Text="Műfaj:"
                        FontSize="15"
                        Margin="10 5 10 0"/>
             <ComboBox x:Name="cbx_mufajKeres"
                      FontSize="15"
-                     Margin="0 0 0 0" Width="178" Height="21"/>
+                     Margin="0 0 0 0" Width="178" Height="21" SelectionChanged="cbx_mufajKeres_SelectionChanged"/>
         </StackPanel>
 
 
@@ -49,7 +49,7 @@
                     FontSize="16"
                     Margin="56 0 0 0" 
                     Width="178" 
-                    Height="21"/>
+                    Height="21" TextChanged="tbx_cim_TextChanged"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal"
@@ -60,7 +60,7 @@
                     FontSize="15"
                     Margin="38 0 0 0" 
                     Width="178" 
-                    Height="21"/>
+                    Height="21" TextChanged="tbx_szerzo_TextChanged"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal"
@@ -71,7 +71,7 @@
                     FontSize="15"
                     Margin="10 0 0 0" 
                     Width="178" 
-                    Height="21"/>
+                    Height="21" TextChanged="tbx_kiadaseve_TextChanged"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal"
@@ -82,7 +82,7 @@
                     FontSize="15"
                     Margin="44 0 0 0" 
                     Width="178" 
-                    Height="21"/>
+                    Height="21" SelectionChanged="cbx_mufaj_SelectionChanged"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal"
@@ -93,7 +93,7 @@
                     FontSize="16"
                     Margin="5 5 0 0" 
                     Width="178" 
-                    Height="21"/>
+                    Height="21" Checked="ckx_kolcsonzo_Checked"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
@@ -101,17 +101,17 @@
                         Content="Hozzáadás" 
                         Width="90" 
                         FontSize="15"
-                        Margin="5"/>
+                        Margin="5" Click="btn_hozzaad_Click"/>
                     <Button x:Name="btn_modositas" 
                         Content="Módosítás" 
                         Width="90" 
                         FontSize="15"
-                        Margin="5"/>
+                        Margin="5" Click="btn_modositas_Click"/>
                     <Button x:Name="btn_torles" 
                         Content="Törlés" 
                         Width="90" 
                         FontSize="15"
-                        Margin="5"/>
+                        Margin="5" Click="btn_torles_Click"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
@@ -119,7 +119,7 @@
                         Content="Űrlap törlése és az adatok betöltése" 
                         Width="290" 
                         FontSize="15"
-                        Margin="5"/>
+                        Margin="5" Click="btn_urlap_Click"/>
                 </StackPanel>
                 
             </StackPanel>
